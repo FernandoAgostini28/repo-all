@@ -5,6 +5,9 @@ import { HttpClientModule } from '@angular/common/http';
 import { AppComponent } from './app.component';
 import { HelloComponent } from './hello/hello.component';
 
+import { ListagemCardsPratosComponent } from './components/listagem-cards-pratos/listagem-cards-pratos.component';
+import { CarrosselPratosAlemaesComponent } from './components/carrossel-pratos-alemaes/carrossel-pratos-alemaes.component';
+
 @NgModule({
   declarations: [
     AppComponent,
@@ -12,7 +15,9 @@ import { HelloComponent } from './hello/hello.component';
   ],
   imports: [
     BrowserModule,
-    HttpClientModule
+    HttpClientModule,
+    ListagemCardsPratosComponent,
+    CarrosselPratosAlemaesComponent
   ],
   providers: [],
   bootstrap: [AppComponent]

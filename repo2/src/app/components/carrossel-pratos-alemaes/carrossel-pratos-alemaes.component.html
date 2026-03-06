@@ -1,0 +1,19 @@
+<div class="carousel-wrapper" *ngIf="dishes$ | async as dishes">
+    <div class="carousel-track">
+        <div class="carousel-slide" *ngFor="let dish of dishes.slice(0, 5)">
+            <div class="slide-content">
+                <div class="badge">Destaque do Dia</div>
+                <h2 class="slide-title">{{ dish.nome_do_prato }}</h2>
+                <p class="slide-description">Experimente o sabor autêntico da Alemanha com nossos ingredientes
+                    selecionados.</p>
+                <div class="slide-price">{{ dish.preco | currency:'EUR' }}</div>
+                <button class="cta-btn">Ver Detalhes</button>
+            </div>
+            <div class="slide-overlay"></div>
+        </div>
+    </div>
+
+    <div class="carousel-dots">
+        <span class="dot" *ngFor="let item of [1,2,3,4,5]; let i = index" [class.active]="i === 0"></span>
+    </div>
+</div>
