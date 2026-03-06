@@ -1,0 +1,25 @@
+<div class="hello-container">
+  <h2>Frontend Component</h2>
+  
+  <div class="status" *ngIf="loading">
+    ⏳ Loading from {{ backendUrl }}...
+  </div>
+
+  <div class="error" *ngIf="error">
+    ❌ {{ error }}
+    <button (click)="fetchHello()">Retry</button>
+  </div>
+
+  <div class="message" *ngIf="!loading && message && !error">
+    {{ message }}
+  </div>
+
+  <button class="ok-button" (click)="onOkButtonClick()" [disabled]="buttonClicked">
+    {{ buttonClicked ? '✓ Clicked' : 'OK' }}
+  </button>
+
+  <div class="info">
+    <p>Backend URL: {{ backendUrl }}</p>
+    <p>Button Status: {{ buttonClicked ? 'Clicked ✓' : 'Not clicked' }}</p>
+  </div>
+</div>
