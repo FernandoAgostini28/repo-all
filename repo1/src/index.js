@@ -38,7 +38,8 @@ app.get('/api/version', (req, res) => {
   });
 });
 
-// Comida Alema endpoint
+// Comida Alema endpoint - Contract-Driven Development
+// Follows strictly c:\Projetos\Fer-particular\all-pastas\.agents\contracts\api-comida-alema-GET.json
 app.get('/api/comida-alema', (req, res) => {
   try {
     const contract = require('../../.agents/contracts/api-comida-alema-GET.json');
