@@ -1,0 +1,184 @@
+﻿{
+    "dishes":  [
+                   {
+                       "id":  1,
+                       "nome_do_prato":  "Currywurst",
+                       "ingredientes_principais":  [
+                                                       "Salsicha de porco",
+                                                       "Ketchup",
+                                                       "Curry em pÃ³"
+                                                   ],
+                       "preco":  8.50,
+                       "is_vegano":  false
+                   },
+                   {
+                       "id":  2,
+                       "nome_do_prato":  "Schnitzel",
+                       "ingredientes_principais":  [
+                                                       "Carne de porco ou vitela",
+                                                       "Farinha de rosca",
+                                                       "Ovo",
+                                                       "LimÃ£o"
+                                                   ],
+                       "preco":  15.90,
+                       "is_vegano":  false
+                   },
+                   {
+                       "id":  3,
+                       "nome_do_prato":  "Pretzel (Brezel)",
+                       "ingredientes_principais":  [
+                                                       "Farinha de trigo",
+                                                       "Ãgua",
+                                                       "Fermento",
+                                                       "Sal grosso"
+                                                   ],
+                       "preco":  3.50,
+                       "is_vegano":  true
+                   },
+                   {
+                       "id":  4,
+                       "nome_do_prato":  "Bratwurst",
+                       "ingredientes_principais":  [
+                                                       "Salsicha de porco",
+                                                       "Especiarias",
+                                                       "Mostarda"
+                                                   ],
+                       "preco":  7.00,
+                       "is_vegano":  false
+                   },
+                   {
+                       "id":  5,
+                       "nome_do_prato":  "Kartoffelsalat (Salada de Batata)",
+                       "ingredientes_principais":  [
+                                                       "Batata",
+                                                       "Cebola",
+                                                       "Vinagre",
+                                                       "Ã“leo",
+                                                       "Mostarda"
+                                                   ],
+                       "preco":  6.50,
+                       "is_vegano":  true
+                   },
+                   {
+                       "id":  6,
+                       "nome_do_prato":  "Eisbein (Joelho de Porco)",
+                       "ingredientes_principais":  [
+                                                       "Joelho de porco",
+                                                       "Sal",
+                                                       "Especiarias"
+                                                   ],
+                       "preco":  22.00,
+                       "is_vegano":  false
+                   },
+                   {
+                       "id":  7,
+                       "nome_do_prato":  "Sauerkraut (Chucrute)",
+                       "ingredientes_principais":  [
+                                                       "Repolho branco",
+                                                       "Sal",
+                                                       "Sementes de cominho"
+                                                   ],
+                       "preco":  4.50,
+                       "is_vegano":  true
+                   },
+                   {
+                       "id":  8,
+                       "nome_do_prato":  "SpÃ¤tzle",
+                       "ingredientes_principais":  [
+                                                       "Farinha de trigo",
+                                                       "Ovo",
+                                                       "Ãgua",
+                                                       "Sal"
+                                                   ],
+                       "preco":  9.50,
+                       "is_vegano":  false
+                   },
+                   {
+                       "id":  9,
+                       "nome_do_prato":  "Apfelstrudel",
+                       "ingredientes_principais":  [
+                                                       "MaÃ§Ã£",
+                                                       "Massa folhada",
+                                                       "Canela",
+                                                       "AÃ§Ãºcar",
+                                                       "Uvas passas"
+                                                   ],
+                       "preco":  6.00,
+                       "is_vegano":  true
+                   },
+                   {
+                       "id":  10,
+                       "nome_do_prato":  "SchwarzwÃ¤lder Kirschtorte (Bolo Floresta Negra)",
+                       "ingredientes_principais":  [
+                                                       "Cerejas",
+                                                       "Creme de leite fresco",
+                                                       "Chocolate",
+                                                       "Kirschwasser (aguardente de cereja)"
+                                                   ],
+                       "preco":  7.50,
+                       "is_vegano":  false
+                   },
+                   {
+                       "id":  11,
+                       "nome_do_prato":  "KÃ¶nigsberger Klopse",
+                       "ingredientes_principais":  [
+                                                       "Carne moÃ­da",
+                                                       "Alcaparras",
+                                                       "Creme de leite",
+                                                       "Caldo de carne"
+                                                   ],
+                       "preco":  14.00,
+                       "is_vegano":  false
+                   },
+                   {
+                       "id":  12,
+                       "nome_do_prato":  "Maultaschen",
+                       "ingredientes_principais":  [
+                                                       "Massa de macarrÃ£o",
+                                                       "Carne moÃ­da",
+                                                       "Espinafre",
+                                                       "Cebola"
+                                                   ],
+                       "preco":  12.50,
+                       "is_vegano":  false
+                   },
+                   {
+                       "id":  13,
+                       "nome_do_prato":  "Rouladen",
+                       "ingredientes_principais":  [
+                                                       "Carne bovina",
+                                                       "Bacon",
+                                                       "Cebola",
+                                                       "Mostarda",
+                                                       "Picles"
+                                                   ],
+                       "preco":  18.50,
+                       "is_vegano":  false
+                   },
+                   {
+                       "id":  14,
+                       "nome_do_prato":  "Sauerbraten",
+                       "ingredientes_principais":  [
+                                                       "Carne bovina marinada",
+                                                       "Vinagre",
+                                                       "Ãgua",
+                                                       "Especiarias",
+                                                       "Legumes"
+                                                   ],
+                       "preco":  20.00,
+                       "is_vegano":  false
+                   },
+                   {
+                       "id":  15,
+                       "nome_do_prato":  "Kartoffelpuffer (Panqueca de Batata)",
+                       "ingredientes_principais":  [
+                                                       "Batata ralada",
+                                                       "Ovo",
+                                                       "Farinha",
+                                                       "Ã“leo"
+                                                   ],
+                       "preco":  5.50,
+                       "is_vegano":  false
+                   }
+               ]
+}

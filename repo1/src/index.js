@@ -38,19 +38,6 @@ app.get('/api/version', (req, res) => {
   });
 });
 
-// Criar Música endpoint
-app.post('/api/musicas', (req, res) => {
-  const { titulo, artista, album, genero, ano } = req.body;
-  res.status(201).json({
-    id: 1, // Mocked ID
-    titulo: titulo || 'Bohemian Rhapsody',
-    artista: artista || 'Queen',
-    album: album || 'A Night at the Opera',
-    genero: genero || 'Rock',
-    ano: ano || 1975
-  });
-});
-
 // Start server
 app.listen(PORT, HOST, () => {
   console.log(`✅ Backend server running on http://${HOST}:${PORT}`);

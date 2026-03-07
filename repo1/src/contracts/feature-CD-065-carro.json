@@ -1,0 +1,8 @@
+﻿{
+    "id":  "uuid-carro-001",
+    "marca":  "Volkswagen",
+    "modelo":  "Golf",
+    "ano":  2024,
+    "cor":  "Azul",
+    "preco":  150000.00
+}
