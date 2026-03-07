@@ -41,10 +41,34 @@ app.get('/api/version', (req, res) => {
 // Comida Alema endpoint
 app.get('/api/comida-alema', (req, res) => {
   try {
-    const contract = require('../../.agents/contracts/api-comida-alema-GET.json');
-    res.json(contract.expected_mock_response);
+    const fs = require('fs');
+    const path = require('path');
+    const contractPath = path.join(__dirname, 'contracts', 'feature-JIRA-101-pratos-alemaes.json');
+    if (!fs.existsSync(contractPath)) throw new Error('Contract asset not found');
+    const contractData = require(contractPath);
+    res.json(contractData);
   } catch (error) {
-    res.status(500).json({ error: 'Contract not found' });
+    res.status(500).json({ error: 'Local contract asset not found', details: error.message });
+  }
+});
+
+// Criar Carro endpoint [CD-065]
+app.post('/api/carros', (req, res) => {
+  try {
+    const fs = require('fs');
+    const path = require('path');
+    const mockPath = path.join(__dirname, 'contracts', 'feature-CD-065-carro.json');
+
+    if (!fs.existsSync(mockPath)) {
+      return res.status(404).json({ error: 'Carro mock contract not found' });
+    }
+
+    const mockResponse = JSON.parse(fs.readFileSync(mockPath, 'utf8'));
+
+    // Simula criação: Retorna o mock com status 201
+    res.status(201).json(mockResponse);
+  } catch (error) {
+    res.status(500).json({ error: 'Internal server error', details: error.message });
   }
 });
 

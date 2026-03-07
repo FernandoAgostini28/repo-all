@@ -18,40 +18,40 @@ param(
 # ============================================================================
 
 $Config = @{
-    WorkspaceRoot = "c:\Projetos\Fer-particular\all-pastas"
-    PromptsDir    = "c:\Projetos\Fer-particular\all-pastas\prompts"
-    WorktreesDir  = "c:\Projetos\Fer-particular\all-pastas\worktrees"
-    RepoRoot      = "c:\Projetos\Fer-particular\all-pastas"
-    PollInterval  = 5000  # milliseconds
+    WorkspaceRoot   = "c:\Projetos\Fer-particular\all-pastas"
+    PromptsDir      = "c:\Projetos\Fer-particular\all-pastas\prompts"
+    WorktreesDir    = "c:\Projetos\Fer-particular\all-pastas\worktrees"
+    RepoRoot        = "c:\Projetos\Fer-particular\all-pastas"
+    PollInterval    = 5000  # milliseconds
     PollMaxAttempts = 120  # 10 minutes total
-    Verbose       = $Verbose
+    Verbose         = $Verbose
 }
 
 # Task definitions
 $Tasks = @{
-    'task-1-button' = @{
-        Name = 'Frontend Button Creation'
-        DependsOn = @()
-        WorktreePath = 'feature-add-create-button'
-        Repo = 'repo2'
-        PromptFile = 'task-1-button.md'
+    'task-1-button'     = @{
+        Name             = 'Frontend Button Creation'
+        DependsOn        = @()
+        WorktreePath     = 'feature-add-create-button'
+        Repo             = 'repo2'
+        PromptFile       = 'task-1-button.md'
         CompletionSignal = 'route-config.json'
     }
     'task-2-edit-route' = @{
-        Name = 'Frontend Edit Route'
-        DependsOn = @('task-1-button')
-        RequiredFiles = @('c:\Projetos\Fer-particular\all-pastas\repo2\src\app\route-config.json')
-        WorktreePath = 'feature-edit-text-route'
-        Repo = 'repo2'
-        PromptFile = 'task-2-edit-route.md'
+        Name             = 'Frontend Edit Route'
+        DependsOn        = @('task-1-button')
+        RequiredFiles    = @('c:\Projetos\Fer-particular\all-pastas\repo2\src\app\route-config.json')
+        WorktreePath     = 'feature-edit-text-route'
+        Repo             = 'repo2'
+        PromptFile       = 'task-2-edit-route.md'
         CompletionSignal = 'route-output.json'
     }
-    'task-3-api' = @{
-        Name = 'Backend API Endpoints'
-        DependsOn = @()
-        WorktreePath = 'feature-text-api'
-        Repo = 'repo1'
-        PromptFile = 'task-3-api.md'
+    'task-3-api'        = @{
+        Name             = 'Backend API Endpoints'
+        DependsOn        = @()
+        WorktreePath     = 'feature-text-api'
+        Repo             = 'repo1'
+        PromptFile       = 'task-3-api.md'
         CompletionSignal = 'api-endpoints.json'
     }
 }
@@ -228,8 +228,8 @@ function Set-TaskStatus {
     $statusFile = Get-TaskStatusFile -TaskId $TaskId
     
     $statusData = @{
-        TaskId = $TaskId
-        Status = $Status
+        TaskId    = $TaskId
+        Status    = $Status
         Timestamp = (Get-Date -Format O)
     } + $Metadata
     
@@ -462,7 +462,13 @@ function Start-Orchestration {
     Write-Host "✅ Task 1 can start immediately (Independent)`n"
     Show-TaskPrompt -TaskId "task-1-button"
     
-    if (Request-Confirmation "Agent 1: Have you completed Task 1? (yes/no): ") {
+    # [CUSTOM] Exibir links de teste antes de confirmar conclusão
+    Write-Host "`n🔗 LINKS DE TESTE (TASK 1):" -ForegroundColor Cyan
+    Write-Host "   - Backend:  http://localhost:3001/api/comida-alema"
+    Write-Host "   - Frontend: http://localhost:4201/admin/pratos-alemaes"
+    Write-Host ""
+
+    if (Request-Confirmation "Agent 1: Have you validated the links above and completed Task 1? (yes/no): ") {
         Set-TaskStatus -TaskId "task-1-button" -Status "in-progress"
     }
     
