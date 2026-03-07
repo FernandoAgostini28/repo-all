@@ -92,3 +92,13 @@ wheels/
 # Temporary files
 *.tmp
 *.temp
+out*.txt
+
+# Angular Cache
+.angular/
+repo2/.angular/
+
+# Worktree System 
+worktrees/
+cd-*-repo*/
+.parallel-workspaces/
