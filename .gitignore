@@ -89,6 +89,16 @@ wheels/
 .installed.cfg
 *.egg
 
+# Production builds and cache
+dist/
+.angular/
+.webpack/
+
+# Contract-driven generated assets (should not be tracked)
+repo1/src/contracts/*.json
+repo1/src/contracts/*.interfaces.ts
+repo2/src/app/models/*.model.ts
+
 # Temporary files
 *.tmp
 *.temp

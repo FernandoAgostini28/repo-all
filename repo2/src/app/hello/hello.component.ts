@@ -1,8 +1,11 @@
 import { Component, OnInit } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
+import { CommonModule } from '@angular/common';
 
 @Component({
   selector: 'app-hello',
+  standalone: true,
+  imports: [CommonModule],
   templateUrl: './hello.component.html',
   styleUrls: ['./hello.component.scss']
 })
@@ -13,7 +16,7 @@ export class HelloComponent implements OnInit {
   error: string | null = null;
   buttonClicked: boolean = false;
 
-  constructor(private http: HttpClient) {}
+  constructor(private http: HttpClient) { }
 
   ngOnInit(): void {
     // Get backend URL from environment
