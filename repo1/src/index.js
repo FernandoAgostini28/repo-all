@@ -38,6 +38,17 @@ app.get('/api/version', (req, res) => {
   });
 });
 
+// Comida Alema endpoint - Contract-Driven Development
+// Follows strictly c:\Projetos\Fer-particular\all-pastas\.agents\contracts\api-comida-alema-GET.json
+app.get('/api/comida-alema', (req, res) => {
+  try {
+    const contract = require('../../.agents/contracts/api-comida-alema-GET.json');
+    res.json(contract.expected_mock_response);
+  } catch (error) {
+    res.status(500).json({ error: 'Contract not found' });
+  }
+});
+
 // Start server
 app.listen(PORT, HOST, () => {
   console.log(`✅ Backend server running on http://${HOST}:${PORT}`);

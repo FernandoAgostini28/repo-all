@@ -1,11 +1,10 @@
-.container {
-  padding: 1rem;
-  max-width: 1200px;
-  margin: 0 auto;
+:host {
+  display: block;
+  background: #000;
+  min-height: 100vh;
+}
 
-  h1 {
-    text-align: center;
-    color: #333;
-    margin-bottom: 2rem;
-  }
+.app-shell {
+  max-width: 100%;
+  margin: 0 auto;
 }

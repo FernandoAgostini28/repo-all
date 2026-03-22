@@ -1,0 +1,31 @@
+<div class="dishes-container">
+    <h1 class="title">Culinária Alemã Premium</h1>
+
+    <div class="dishes-grid" *If="dishes$ | async as dishes">
+        <div class="dish-card" *ngFor="let dish of dishes">
+            <div class="card-header">
+                <span class="id-badge">#{{ dish.id }}</span>
+                <span class="vegan-tag" *ngIf="dish.is_vegano">Vegan</span>
+            </div>
+
+            <h2 class="dish-name">{{ dish.nome_do_prato }}</h2>
+
+            <div class="ingredients">
+                <h3>Ingredientes</h3>
+                <ul>
+                    <li *ngFor="let ing of dish.ingredientes_principais">{{ ing }}</li>
+                </ul>
+            </div>
+
+            <div class="card-footer">
+                <span class="price">{{ dish.preco | currency:'EUR' }}</span>
+                <button class="order-btn">Pedir Agora</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="loading" *ngIf="!(dishes$ | async)">
+        <div class="spinner"></div>
+        <p>Carregando pratos premium...</p>
+    </div>
+</div>
